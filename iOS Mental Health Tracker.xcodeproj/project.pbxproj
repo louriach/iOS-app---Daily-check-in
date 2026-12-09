@@ -286,7 +286,7 @@
 				DEVELOPMENT_TEAM = GC9P9GFS95;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "Daily traffic light mental health tracker";
+				INFOPLIST_KEY_CFBundleDisplayName = "Dear Olive";
 				INFOPLIST_KEY_CFBundleIconName = AppIcon;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
 				INFOPLIST_KEY_NSMicrophoneUsageDescription = "This app needs access to your microphone to record voice notes for your daily check-ins.";
@@ -324,7 +324,7 @@
 				DEVELOPMENT_TEAM = GC9P9GFS95;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "Daily traffic light mental health tracker";
+				INFOPLIST_KEY_CFBundleDisplayName = "Dear Olive";
 				INFOPLIST_KEY_CFBundleIconName = AppIcon;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
 				INFOPLIST_KEY_NSMicrophoneUsageDescription = "This app needs access to your microphone to record voice notes for your daily check-ins.";
